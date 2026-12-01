@@ -55,7 +55,7 @@ Os agentes conversam pelo `conversa.md` de cada vídeo: o revisor pergunta "por 
 O YouTube desmonetiza conteúdo "inautêntico": produzido em massa, repetitivo ou com cara de template. Por isso todo vídeo precisa de ângulo próprio, variação real de estrutura e estilo, fatos com fonte, nada de terceiros sem licença e rótulo de conteúdo sintético quando tiver cena realista de IA. Detalhes em `referencias/politica-youtube.md`.
 
 ## 💰 Créditos
-Estimativa antes de gerar, sempre. 720p, cenas de até 15 s, cenas coringa reaproveitadas da `biblioteca/`, modelo potente (Seedance) só pra cena com pessoa.
+Estimativa antes de gerar, sempre. 720p, cada cena com a duração que precisar, cenas coringa reaproveitadas da `biblioteca/`, modelo potente (Seedance) só pra cena com pessoa.
 
 ## 🗂️ Estrutura
 ```
@@ -73,8 +73,8 @@ canal-dark/
 
 ## 🔌 Precisa ter
 - Plugin **youtube-agent** instalado (yt-viral, yt-script, yt-package, yt-seo, yt-shorts, yt-retention...)
-- Conectores: **ElevenLabs**, **Higgsfield**, **Google Drive**
-- Brave logado no YouTube Studio e no ChatGPT
-- Opcional: Pikzels (thumbs), NexLev (pesquisa/SEO), plugin hyperframes
+- Conectores: **ElevenLabs**, **Higgsfield**, **Google Drive**, Canva, Adobe Express, HyperFrames
+- Brave logado no YouTube Studio, ChatGPT e Google Flow
+- Sem assinatura nova: o que faltar é feito com alternativa nativa. Quando monetizar, assinar **NexLev/vidIQ** e **Pikzels** (lista em `referencias/ferramentas.md`)
 
 <div align="center"><sub>Inspirado no fluxo de agentes mostrado pelo canal Projeto Renda Digital.</sub></div>

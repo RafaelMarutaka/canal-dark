@@ -20,7 +20,7 @@ O YouTube não paga vídeo "inautêntico": produzido em massa, repetitivo, com c
 7. Só material próprio ou com licença. Nada de clipe, música ou imagem de terceiros sem licença.
 
 ## Regras de operação
-- **Créditos de IA** (Higgsfield, ElevenLabs, Google Flow, qualquer geração paga): sempre mostrar a estimativa de créditos do lote e esperar o ok do Rafael antes de gerar. 720p por padrão, cenas de até 15 s. Modelo potente (ex.: Seedance 2.5) só pra cena com pessoa/UGC.
+- **Créditos de IA** (Higgsfield, ElevenLabs, Google Flow, qualquer geração paga): sempre mostrar a estimativa de créditos do lote e esperar o ok do Rafael antes de gerar. 720p por padrão. Cada cena tem a duração que ela precisar (o diretor-3d decide pelo áudio da cena). Modelo potente (ex.: Seedance 2.5) só pra cena com pessoa/UGC.
 - **Publicação**: o entregador sobe sempre como **privado** e avisa o Rafael. Só agenda ou publica sozinho se o `canal.md` tiver `modo_autonomo: sim` (o Rafael liga quando confiar no padrão).
 - **Navegador**: Brave (YouTube Studio, ChatGPT, Google Flow). `playwright-cli` pra páginas públicas.
 - **Textos** (roteiro, título, descrição, comentário) humanizados conforme `referencias/escrita-humanizada.md`, no idioma do canal.
@@ -29,5 +29,5 @@ O YouTube não paga vídeo "inautêntico": produzido em massa, repetitivo, com c
 ## Skills e ferramentas
 - Plugin `youtube-agent` (yt-viral, yt-plan, yt-script, yt-package, yt-seo, yt-chapters, yt-shorts, yt-retention, yt-audit, yt-comment, yt-edit) e a skill `yt-completo`.
 - `filmes-em-codigo`: vídeo em código nos estilos da biblioteca do Rafael.
-- Conectores: ElevenLabs (narração), Higgsfield (cenas e imagens), Google Drive (backup).
-- Ferramentas que o cara do vídeo de referência usa e podem entrar quando o Rafael assinar: ElevenLabs (narração), Higgsfield (visuais), Pikzels (thumbnails), NexLev (pesquisa e SEO).
+- Conectores que o Rafael tem: ElevenLabs (narração), Higgsfield (cenas, imagens, voz), Google Drive (backup), Canva e Adobe Express (thumbs), HyperFrames (montagem). No Brave: ChatGPT (imagens), Google Flow, YouTube Studio.
+- **Use só o que ele tem.** Se uma etapa pedir uma ferramenta que ele não tem (ex.: Pikzels, NexLev), faça com a alternativa nativa e anote qual usou. Tabela completa em `referencias/ferramentas.md`, com o que assinar quando o canal monetizar.
