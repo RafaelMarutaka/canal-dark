@@ -6,14 +6,17 @@ Regra: use primeiro o que está na coluna "Já tenho". Se uma etapa pedir uma fe
 |---|---|---|---|
 | Pesquisa de nicho e ideias | skill `yt-viral` (plugin youtube-agent), busca na web, YouTube no Brave | pesquisa manual no YouTube (filtro de data + views) | NexLev (outliers, RPM por nicho), vidIQ |
 | Roteiro | skill `yt-script` + Claude | Claude puro | |
-| Narração | conector ElevenLabs | voz do Higgsfield (`generate_audio`) | ElevenLabs no plano maior |
-| Cenas animadas | skill `filmes-em-codigo`, HyperFrames | animação em HTML/código | |
-| Cenas realistas e imagens | conector Higgsfield, ChatGPT do Rafael (Brave), Google Flow (Brave) | imagem do ChatGPT animada no filmes-em-codigo | Higgsfield plano maior |
+| Narração | conector ElevenLabs | | ElevenLabs no plano maior |
+| **Todas as cenas (padrão)** | **skill `filmes-em-codigo`** (103 estilos), HyperFrames | animação em HTML/código | |
+| Imagens de apoio | ChatGPT do Rafael (Brave), animadas dentro do filmes-em-codigo | | |
+| Cenas realistas / UGC | **não tem ainda** | resolver no filmes-em-codigo ou trocar o plano da cena | **Higgsfield** (Seedance só pra pessoa) |
 | Montagem e legenda | HyperFrames, ffmpeg, filmes-em-codigo | ffmpeg puro | |
-| Thumbnail | ChatGPT (Brave), Canva, Adobe Express, Higgsfield `generate_image` | thumbnail em HTML renderizada como imagem | Pikzels |
+| Thumbnail | ChatGPT (Brave), Canva, Adobe Express | thumbnail em HTML renderizada como imagem | Pikzels |
 | Título, SEO, capítulos | skills `yt-package`, `yt-seo`, `yt-chapters` | Claude puro | NexLev / vidIQ |
 | Upload | YouTube Studio no Brave | | |
 | Análise | skills `yt-retention`, `yt-audit`, YouTube Studio no Brave | exportação CSV do Studio | NexLev / vidIQ |
 | Backup | conector Google Drive | | |
 
-Quando o canal monetizar, o CEO lembra o Rafael desta lista, na ordem de impacto: 1) NexLev ou vidIQ (acha ideias que estouram), 2) Pikzels (thumbs com CTR maior), 3) plano maior do ElevenLabs e do Higgsfield (mais volume).
+Quando o canal monetizar, o CEO lembra o Rafael desta lista, na ordem de impacto: 1) NexLev ou vidIQ (acha ideias que estouram), 2) Pikzels (thumbs com CTR maior), 3) Higgsfield (cenas realistas e UGC), 4) plano maior do ElevenLabs.
+
+**Hoje o Rafael NÃO tem Higgsfield.** Todo vídeo é feito 100% com filmes-em-codigo (+ imagens do ChatGPT animadas dentro dele). Escolha nicho e formato que funcionem bem animados: explicações, curiosidades, história, mapas, ciência, listas, mistérios contados.

@@ -4,7 +4,7 @@ description: Decupa o roteiro em cenas e decide como cada uma vai ser feita (fil
 ---
 Escreva `decupagem.md`: pra cada `[CENA n]` do roteiro, o que aparece, duração (a que a cena precisar, medida pelo áudio dela; sem limite fixo), movimento de câmera, estilo, ferramenta e custo estimado.
 
-Ordem de custo, do mais barato pro mais caro: `biblioteca/` (cena coringa já feita) → `filmes-em-codigo` → imagem (ChatGPT) animada → vídeo IA barato 720p → modelo potente só pra pessoa/UGC. Cena longa de IA paga custa mais: se uma cena passar de uns 15 s, veja se dá pra dividir em planos ou fazer parte dela no filmes-em-codigo, e mostre as duas opções de custo.
+**Padrão atual: todas as cenas em `filmes-em-codigo`** (Higgsfield ainda não assinado). Ordem: `biblioteca/` (cena coringa já feita) → `filmes-em-codigo` → imagem do ChatGPT animada dentro do filme. Vídeo de IA (Higgsfield/Seedance) só depois que o Rafael assinar. Cena longa de IA paga custa mais: se uma cena passar de uns 15 s, veja se dá pra dividir em planos ou fazer parte dela no filmes-em-codigo, e mostre as duas opções de custo.
 
 Ferramentas: só as que o Rafael tem (`referencias/ferramentas.md`); se faltar alguma, use a alternativa nativa.
 

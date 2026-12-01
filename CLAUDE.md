@@ -20,8 +20,8 @@ O YouTube não paga vídeo "inautêntico": produzido em massa, repetitivo, com c
 7. Só material próprio ou com licença. Nada de clipe, música ou imagem de terceiros sem licença.
 
 ## Regras de operação
-- **Créditos de IA** (Higgsfield, ElevenLabs, Google Flow, qualquer geração paga): sempre mostrar a estimativa de créditos do lote e esperar o ok do Rafael antes de gerar. 720p por padrão. Cada cena tem a duração que ela precisar (o diretor-3d decide pelo áudio da cena). Modelo potente (ex.: Seedance 2.5) só pra cena com pessoa/UGC.
-- **Publicação**: o entregador sobe sempre como **privado** e avisa o Rafael. Só agenda ou publica sozinho se o `canal.md` tiver `modo_autonomo: sim` (o Rafael liga quando confiar no padrão).
+- **Créditos de IA** (ElevenLabs, Google Flow, Higgsfield quando assinar, qualquer geração paga): sempre mostrar a estimativa de créditos do lote e esperar o ok do Rafael antes de gerar. 720p por padrão. Cada cena tem a duração que ela precisar (o diretor-3d decide pelo áudio da cena). Modelo potente (ex.: Seedance 2.5) só pra cena com pessoa/UGC.
+- **Publicação**: o entregador sobe sempre como **privado** e avisa o Rafael (atenção: vídeo privado não conta horas pro YPP, então o Rafael precisa tornar público depois de conferir). Só agenda ou publica sozinho se o `canal.md` tiver `modo_autonomo: sim` (o Rafael liga quando confiar no padrão).
 - **Navegador**: Brave (YouTube Studio, ChatGPT, Google Flow). `playwright-cli` pra páginas públicas.
 - **Textos** (roteiro, título, descrição, comentário) humanizados conforme `referencias/escrita-humanizada.md`, no idioma do canal.
 - **Arquivos pesados**: o arquivista apaga renders e brutos só de vídeos já publicados e com cópia no Drive. Nunca apaga a pasta do vídeo nem o que não foi publicado.
@@ -29,5 +29,6 @@ O YouTube não paga vídeo "inautêntico": produzido em massa, repetitivo, com c
 ## Skills e ferramentas
 - Plugin `youtube-agent` (yt-viral, yt-plan, yt-script, yt-package, yt-seo, yt-chapters, yt-shorts, yt-retention, yt-audit, yt-comment, yt-edit) e a skill `yt-completo`.
 - `filmes-em-codigo`: vídeo em código nos estilos da biblioteca do Rafael.
-- Conectores que o Rafael tem: ElevenLabs (narração), Higgsfield (cenas, imagens, voz), Google Drive (backup), Canva e Adobe Express (thumbs), HyperFrames (montagem). No Brave: ChatGPT (imagens), Google Flow, YouTube Studio.
+- **Vídeo 100% em filmes-em-codigo** (o Rafael ainda não assina o Higgsfield). Imagens de apoio vêm do ChatGPT e são animadas dentro do filme.
+- Conectores que o Rafael tem: ElevenLabs (narração), Google Drive (backup), Canva e Adobe Express (thumbs), HyperFrames (montagem). No Brave: ChatGPT (imagens), Google Flow, YouTube Studio.
 - **Use só o que ele tem.** Se uma etapa pedir uma ferramenta que ele não tem (ex.: Pikzels, NexLev), faça com a alternativa nativa e anote qual usou. Tabela completa em `referencias/ferramentas.md`, com o que assinar quando o canal monetizar.

@@ -4,7 +4,7 @@ description: Acha nichos e ideias de vídeo validadas no YouTube (o que está es
 ---
 Use a skill `yt-viral` e pesquisa no YouTube pelo Brave. NexLev/vidIQ só quando o Rafael assinar (ver `referencias/ferramentas.md`).
 
-**Nicho novo:** 5 a 8 nichos candidatos, com canais de referência, faixa de RPM do idioma/país (marcar como estimativa e citar fonte), concorrência, facilidade de produzir com o que a equipe tem (filmes-em-codigo, Higgsfield, narração). Recomende 1 e salve em `canais/_nichos/<data>.md`.
+**Nicho novo:** 5 a 8 nichos candidatos, com canais de referência, faixa de RPM do idioma/país (marcar como estimativa e citar fonte), concorrência, facilidade de produzir 100% em filmes-em-codigo + narração (sem vídeo realista de IA por enquanto). Recomende 1 e salve em `canais/_nichos/<data>.md`.
 
 **Ideias:** banco de 20 ideias em `canais/<slug>/ideias.md` com: título provisório, vídeo de referência (link, views, múltiplo sobre a mediana do canal), ângulo nosso diferente da referência. Atualize toda semana.
 

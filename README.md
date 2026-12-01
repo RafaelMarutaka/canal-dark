@@ -73,8 +73,9 @@ canal-dark/
 
 ## 🔌 Precisa ter
 - Plugin **youtube-agent** instalado (yt-viral, yt-script, yt-package, yt-seo, yt-shorts, yt-retention...)
-- Conectores: **ElevenLabs**, **Higgsfield**, **Google Drive**, Canva, Adobe Express, HyperFrames
+- Vídeo **100% em filmes-em-codigo** (sem Higgsfield por enquanto)
+- Conectores: **ElevenLabs**, **Google Drive**, Canva, Adobe Express, HyperFrames
 - Brave logado no YouTube Studio, ChatGPT e Google Flow
-- Sem assinatura nova: o que faltar é feito com alternativa nativa. Quando monetizar, assinar **NexLev/vidIQ** e **Pikzels** (lista em `referencias/ferramentas.md`)
+- Sem assinatura nova: o que faltar é feito com alternativa nativa. Quando monetizar, assinar **NexLev/vidIQ**, **Pikzels** e **Higgsfield** (lista em `referencias/ferramentas.md`)
 
 <div align="center"><sub>Inspirado no fluxo de agentes mostrado pelo canal Projeto Renda Digital.</sub></div>
