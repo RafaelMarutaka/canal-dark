@@ -38,3 +38,4 @@ modo_autonomo: nao        # sim = o entregador agenda e publica sozinho
 
 ## Monetização
 - Status YPP: inscritos 0 / 1.000 · horas 0 / 4.000 (ou Shorts 10 mi views/90 dias)
+- Canal criado no YouTube pelo Rafael em 2026-11-30. Login e senha ficam só com o Rafael: nenhum agente guarda credenciais nem faz login por ele.
