@@ -17,7 +17,7 @@ O YouTube não paga vídeo "inautêntico": produzido em massa, repetitivo, com c
 4. Nada de persona de IA falando de saúde, finanças ou temas sensíveis como se fosse especialista. Nada de conteúdo chocante ou apelativo.
 5. Fatos verificados, com fonte em `fontes.md`. Nunca inventar número, citação ou acontecimento.
 6. Rótulo de conteúdo alterado/sintético no upload quando houver cena realista gerada por IA (pessoa, lugar ou evento que parece real).
-7. Só material próprio ou com licença. Nada de clipe, música ou imagem de terceiros sem licença.
+7. Material de terceiros (YouTube, Pinterest etc.) só em trechos curtos (poucos segundos), de muitas fontes diferentes, alternando e sempre por baixo de gráfico, texto ou narração própria: nunca um vídeo inteiro copiado com legenda. Regra liberada pelo Rafael em 2026-11-30; cada trecho entra no `fontes.md` com link, canal e tempo usado. Prefira licença livre (Commons, Pexels, CC) quando houver. Música de terceiros continua proibida.
 
 ## Regras de operação
 - **Créditos de IA** (ElevenLabs, Google Flow, Higgsfield quando assinar, qualquer geração paga): sempre mostrar a estimativa de créditos do lote e esperar o ok do Rafael antes de gerar. 720p por padrão. Cada cena tem a duração que ela precisar (o diretor-3d decide pelo áudio da cena). Modelo potente (ex.: Seedance 2.5) só pra cena com pessoa/UGC.

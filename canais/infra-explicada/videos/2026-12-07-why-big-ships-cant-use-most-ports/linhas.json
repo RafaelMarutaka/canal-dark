@@ -1,0 +1,117 @@
+[
+ {
+  "id": "L01",
+  "scene": "hook",
+  "text": "In November 2023, a ship called Mumbai Maersk pulled into the English port of Felixstowe. It carries just over twenty thousand containers."
+ },
+ {
+  "id": "L02",
+  "scene": "hook",
+  "text": "It arrived sitting 16.8 meters deep in the water, and left a day later at 17."
+ },
+ {
+  "id": "L03",
+  "scene": "hook",
+  "text": "The harbor authority called that the deepest any ship had ever sat in that port. The channel it needed had been finished four weeks before."
+ },
+ {
+  "id": "L04",
+  "scene": "hook",
+  "text": "So here's the question. When a shipping line orders a bigger ship, who decides how big is too big? Not the shipyard. The port."
+ },
+ {
+  "id": "L05",
+  "scene": "depth",
+  "text": "Start with the water. A container ship is a floating warehouse, and the more it carries, the deeper it sinks. That depth is called its draft."
+ },
+ {
+  "id": "L06",
+  "scene": "depth",
+  "text": "A small ship with a thousand containers sits about eight meters down. Ships above fourteen thousand can sit down to sixteen."
+ },
+ {
+  "id": "L07",
+  "scene": "depth",
+  "text": "And the channel has to be deeper than the ship. A moving ship settles lower, so engineers want roughly two feet more than the number on paper."
+ },
+ {
+  "id": "L08",
+  "scene": "depth",
+  "text": "Hamburg can wait for the sea to help. A reference ship, 350 meters long, may draw 13.8 meters at any hour. Wait for the incoming tide, and the same ship may draw 16.1."
+ },
+ {
+  "id": "L09",
+  "scene": "depth",
+  "text": "Felixstowe chose to dig. It took its approach channel from 14.5 meters to 16, and its two deepest berths from 16 to 18. The harbor authority puts the bill at 130 million pounds."
+ },
+ {
+  "id": "L10",
+  "scene": "cranes",
+  "text": "Now say the water is deep enough. The ship still has to be unloaded, and that is a problem about arms."
+ },
+ {
+  "id": "L11",
+  "scene": "cranes",
+  "text": "The newest ships are close to sixty meters wide, with containers stacked twenty-three rows across the deck, or more."
+ },
+ {
+  "id": "L12",
+  "scene": "cranes",
+  "text": "A crane on the dock has to reach over every one of those rows, to the far side of the ship. At Pier 400 in Los Angeles, three new cranes stretch their booms past 223 feet to reach twenty-three containers across. Each one stands 294 feet tall."
+ },
+ {
+  "id": "L13",
+  "scene": "cranes",
+  "text": "Hamburg's newest crane bridges reach across twenty-six rows."
+ },
+ {
+  "id": "L14",
+  "scene": "cranes",
+  "text": "An older crane can't. It can be raised and reinforced, which takes it out of service for four to seven weeks on average. Or it gets replaced."
+ },
+ {
+  "id": "L15",
+  "scene": "system",
+  "text": "A deep channel is only the start. The port also needs berths, cranes, room to turn the ship around, and a yard big enough to put twenty thousand boxes down."
+ },
+ {
+  "id": "L16",
+  "scene": "system",
+  "text": "Depth alone doesn't mean capacity. It just decides who gets to try."
+ },
+ {
+  "id": "L17",
+  "scene": "bill",
+  "text": "In the United States, deepening a channel runs through the Army Corps of Engineers and Congress. Savannah went from 42 feet to 47. A 2017 report to Congress listed the construction cost at 703 million dollars. A transport reference puts the port at 47 feet in 2022."
+ },
+ {
+  "id": "L18",
+  "scene": "bill",
+  "text": "New York reached 50 feet in 2016. Charleston reached 52 in 2022. Ships above ten thousand containers want about fifty."
+ },
+ {
+  "id": "L19",
+  "scene": "bill",
+  "text": "Gulf Coast ports sit under 45 feet at low water, which fits ships under eight thousand containers. Houston is the exception, at 46 and a half feet, as of 2025."
+ },
+ {
+  "id": "L20",
+  "scene": "bill",
+  "text": "On the West Coast, most ports can take twelve thousand containers or more. And in Prince Rupert, Canada, the berth can technically handle the largest ships anyone has designed."
+ },
+ {
+  "id": "L21",
+  "scene": "end",
+  "text": "So the map of global shipping isn't drawn only by shipping lines. It's drawn by which ports said yes to hundreds of millions of dollars of digging, and which ones couldn't."
+ },
+ {
+  "id": "L22",
+  "scene": "end",
+  "text": "Hamburg's fairway work officially started in July 2019. Its last stage was cleared in January 2022. Every meter of depth is a decision made years before the ship shows up."
+ },
+ {
+  "id": "L23",
+  "scene": "end",
+  "text": "The ship is the part everyone photographs. The port is the part that decides."
+ }
+]
