@@ -418,6 +418,57 @@ function sceneEnd(g, t) {
   }
 }
 
+
+// ---------------- real footage cutaways (Mixkit free license; see fontes.md) ----------------
+// Cada janela cobre a tela cheia com trechos curtos de imagem real; os gráficos continuam rodando por baixo.
+const FPS_M = 24;
+const CUT = [
+  { a: 0, b: 12.0, segs: [['35866', 2], ['35347', 8], ['35869', 10]], title: true },
+  { a: 19.6, b: 29.8, segs: [['4012', 4], ['4011', 6]] },
+  { a: 43.1, b: 53.6, segs: [['27950', 1], ['35347', 20], ['36309', 0]] },
+  { a: 78.4, b: 88.8, segs: [['30117', 0], ['31027', 0]] },
+  { a: 104.8, b: 113.6, segs: [['4450', 3], ['31094', 0]] },
+  { a: 131.0, b: 139.4, segs: [['30467', 2], ['11431', 0]] },
+  { a: 142.3, b: 146.2, segs: [['36309', 3]] },
+  { a: 159.3, b: 166.0, segs: [['20179', 0], ['31024', 0]] },
+  { a: 207.7, b: 214.8, segs: [['46500', 0]] },
+  { a: 220.6, b: 227.2, segs: [['30125', 0], ['31011', 0]] },
+  { a: 234.3, b: 246.0, segs: [['30955', 0], ['36341', 0]] },
+  { a: 261.9, b: 266.0, segs: [['35866', 22]] },
+];
+function cutAt(t) { return CUT.find(c => t >= c.a - .01 && t < c.b + .01); }
+function cutFrame(c, t) {
+  const n = c.segs.length, L = (c.b - c.a) / n, i = Math.max(0, Math.min(n - 1, Math.floor((t - c.a) / L)));
+  const [id, ss] = c.segs[i], local = Math.max(0, t - c.a - i * L);
+  return { id, i, local, L, url: `.cache/${id}_${String(Math.max(1, Math.round((ss + local) * FPS_M) + 1)).padStart(4, '0')}.jpg` };
+}
+export function needed(t) { const c = cutAt(t); return c ? [cutFrame(c, t).url] : []; }
+function footage(g, t) {
+  const c = cutAt(t); if (!c) return false;
+  const fr = cutFrame(c, t), img = window.IMG?.(fr.url); if (!img) return false;
+  const edge = Math.min(seg(t, c.a, c.a + .35), 1 - seg(t, c.b - .35, c.b));   // fade at window edges
+  const k = 1 + .06 * (fr.local / fr.L);                                          // slow push-in
+  g.save(); g.globalAlpha = clamp(edge, 0, 1);
+  g.filter = 'saturate(.88) contrast(1.04)';
+  g.translate(960, 540); g.scale(k, k); g.drawImage(img, -960, -540, 1920, 1080); g.filter = 'none';
+  g.setTransform(2 / 3, 0, 0, 2 / 3, 0, 0);
+  const vg = g.createLinearGradient(0, 700, 0, 1080); vg.addColorStop(0, 'rgba(20,16,14,0)'); vg.addColorStop(1, 'rgba(20,16,14,.55)');
+  g.fillStyle = vg; g.fillRect(0, 700, 1920, 380);
+  // map-label chip, same family as the subtitle card
+  g.font = `600 22px ${FONT}`; g.letterSpacing = '3px'; const w = g.measureText('ILLUSTRATIVE FOOTAGE').width + 44;
+  g.beginPath(); g.roundRect(48, 44, w, 46, 10); g.fillStyle = 'rgba(251,244,230,.95)'; g.fill(); g.strokeStyle = INK; g.lineWidth = 2.5; g.stroke();
+  g.fillStyle = INK; g.textBaseline = 'middle'; g.fillText('ILLUSTRATIVE FOOTAGE', 70, 68);
+  if (c.title) {
+    const a = eo(seg(t, .3, 1.2)) * (1 - ss(seg(t, 2.0, 2.6)));
+    if (a > 0) {
+      g.globalAlpha = a * clamp(edge, 0, 1); g.fillStyle = 'rgba(20,16,14,.35)'; g.fillRect(0, 0, 1920, 1080);
+      g.font = `600 78px ${FONT}`; g.letterSpacing = '5px'; g.fillStyle = '#FBF4E6'; g.textBaseline = 'alphabetic';
+      g.fillText('WHY A GIANT SHIP IS ONLY', 90, 480); g.fillStyle = '#F2A06B'; g.fillText('AS BIG AS ITS PORT', 90, 575);
+    }
+  }
+  g.restore(); return true;
+}
+
 export function render(g, t, Q) {
   TXT = []; ground(g);
   const sc = LN;
@@ -427,5 +478,6 @@ export function render(g, t, Q) {
   else if (t < at('L17')) sceneSystem(g, t);
   else if (t < at('L21')) sceneBill(g, t);
   else sceneEnd(g, t);
+  if (!Q.has('nofoot')) footage(g, t);
   if (!Q.has('nosub')) { const s = SUBS.find(s => t >= s.t0 && t < s.end); if (s) subtitle(g, s, t); }
 }

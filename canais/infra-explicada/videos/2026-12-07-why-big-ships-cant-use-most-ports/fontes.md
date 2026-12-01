@@ -25,3 +25,33 @@ Verificado em 2026-11-30 (leitura das páginas). Números são os da fonte, sem 
 ## Pendente / não usado
 - Nenhuma página lida dá o número de portos do mundo que recebem os maiores navios. Por isso o vídeo NÃO afirma "a maioria dos portos não recebe". Título do vídeo ajustado.
 - Mott MacDonald "Avoiding the choke": a página não carregou. Não usada.
+
+## Imagem de apoio (v2 da prévia, 2026-12-01)
+Todas as cenas com imagem real são cortes curtos (3 a 6 s) de clipes do **Mixkit**, licença "Stock Video Free License" (uso comercial permitido, sem atribuição; https://mixkit.co/license/). Entram sempre sob legenda, com o rótulo "ILLUSTRATIVE FOOTAGE" e junto dos gráficos do filme. As imagens **não** mostram o Mumbai Maersk nem os portos citados no roteiro: são ilustração, e o rótulo na tela diz isso. Os arquivos reencodados estão em `filme/media/`. Nenhum vídeo de outro canal do YouTube entrou nesta versão.
+
+| Clipe (id) | Título no Mixkit | Onde entra |
+|---|---|---|
+| 35866 | Large cargo ship leaving for the ocean | gancho (L01), final (L23) |
+| 35347 | Cargo ship sailing in the sea | gancho (L01), água (L05) |
+| 35869 | Flying over a cargo ship leaving a port | gancho (L01) |
+| 4012 | Cranes working on unloading dock | L03 |
+| 4011 | Cargo ship full of containers | L03 |
+| 27950 | Large container ship out in the ocean | L05 |
+| 36309 | Huge container area on a shoreline, aerial shot | L05, L13 |
+| 30117 | Container port time-lapse on a foggy day | L08 |
+| 31027 | Shenzhen container port terminal | L08 |
+| 4450 | Workers moving containers from a cargo ship | L10 |
+| 31094 | Hong Kong cranes, a container port working | L10 |
+| 30467 | Loading port with cranes, containers and ships | L12 |
+| 11431 | Port of Singapore with ships, cranes and containers | L12 |
+| 20179 | Singapore trading port and cranes time-lapse | L15 |
+| 31024 | Unloading a cargo ship in the container port | L15 |
+| 46500 | Large container ships with cranes in the commercial port, Novorossiysk | L19 |
+| 30125 | Aerial view of the container port in Busan | L20 |
+| 31011 | Shanghai containerport and cranes working | L20 |
+| 30955 | From day to night in the Hong Kong container port | L21 |
+| 36341 | Cargo ship port packed with containers | L21 |
+
+Link de cada clipe: `https://mixkit.co/free-stock-video/<título-em-minúsculas-com-hífen>-<id>/` (ex.: `.../cargo-ship-full-of-containers-4011/`).
+
+Testado e descartado: Pexels e Pixabay bloqueiam acesso automático; trechos do YouTube não baixam do ambiente em nuvem (pede login anti-robô); o Wikimedia Commons limitou os downloads.
