@@ -18,3 +18,6 @@
 
 ## v2 da prévia (2026-12-01)
 Rafael achou a v1 pouco dinâmica. v2: 12 janelas de imagem real (Mixkit, licença livre, ver `fontes.md`) alternando com os gráficos, gancho refeito sobre imagem de navio. Sem áudio, sem crédito pago. Render: `filme/prep.sh` e `node filme/render.mjs`. Próximo: ok do Rafael, depois narração ElevenLabs eleven_v4 (Hartley).
+
+## v3 da prévia (2026-12-01)
+Rafael gostou das imagens, mas achou a edição e a legenda fracas. v3 refeita no Remotion (`remotion/`): cortes de 2 a 4 s com transição em cunha, legenda palavra por palavra, marcadores de capítulo, números em destaque. Camada de gráficos = render do `filme/` com `?nofoot&nosub` (`remotion/public/iso.mp4`, não versionado). Render: `cd remotion && npm i && npm run render`. Sem áudio, sem crédito pago.
