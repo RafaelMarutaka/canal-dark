@@ -1,4 +1,4 @@
-# Canal: Infra Explicada (nome provisório, slug: infra-explicada)
+# Canal: Steel Arteries (slug: infra-explicada)
 
 modo_autonomo: nao        # sim = o entregador agenda e publica sozinho
 
@@ -7,10 +7,10 @@ modo_autonomo: nao        # sim = o entregador agenda e publica sozinho
 - Idioma e país-alvo: inglês, público EUA/Reino Unido/Canadá/Austrália (maior CPM; ver `referencias` da pesquisa em `/mnt/project-files/novo-canal/nichos.md`). Escolha do idioma: recomendação do Claude, aprovada implicitamente pelo Rafael ao mandar prosseguir; confirmar se ele quiser português.
 - Público: adultos de 20 a 45 anos, curiosos, que gostam de entender como o mundo físico funciona e por que as coisas custam o que custam. Procuram "how does X work", "why is X so expensive", "who controls X".
 - Promessa do canal (1 frase): Você aprende, em 8 a 12 minutos, por que as coisas que movem o mundo (navios, trens, cabos, redes) são do jeito que são e quem paga a conta.
-- Nome, @ e link: a definir pelo Rafael. Opções sugeridas (checar disponibilidade no YouTube): "Quiet Machinery", "The Long Haul", "How It Ships".
+- Nome, @ e link: **Steel Arteries** (escolhido pelo Claude a pedido do Rafael em 2026-11-30). Na busca do YouTube de 2026-11-30 não apareceu canal com esse título. O @ só se confirma na criação do canal no Studio. "Quiet Machinery", "The Long Haul" e "How It Ships" foram descartados: já existem canais com esses nomes.
 
 ## Voz
-- voice_id ElevenLabs: a definir pelo Rafael entre Reid (wrHdxd5OU8KhX2yo1gWt, americano, calmo, explicador de negócios) e Hartley (mwQAr9Sf3hyS0e4rIpYV, britânico, curioso, feito pra documentário e explainer, lida bem com nomes de lugar e números).
+- voice_id ElevenLabs: **Hartley** `mwQAr9Sf3hyS0e4rIpYV` (britânico, curioso, feito pra YouTube explainer e geografia; lida bem com nomes de lugar e números). Escolhida pelo Claude a pedido do Rafael. Reserva: Reid `wrHdxd5OU8KhX2yo1gWt` (americano, calmo). Fixa pro canal inteiro. Antes de gerar o primeiro vídeo, testar um trecho curto de roteiro (estimativa de créditos antes).
 - Tom: calmo, curioso, direto, com opinião. Um amigo que explica algo fascinante, sem tom de aula.
 - Usamos: números concretos com fonte, comparação ("é como..."), frase curta depois de frase longa, pergunta que o próprio vídeo responde. Evitamos: vocabulário de IA (ver `referencias/escrita-humanizada.md`), "let's dive in", "in today's video", "game-changer", gancho com promessa vazia, fechamento resumindo tudo.
 
@@ -27,8 +27,8 @@ modo_autonomo: nao        # sim = o entregador agenda e publica sozinho
 - Estruturas de roteiro já usadas (o produtor alterna): nenhuma ainda. Catálogo: história narrada, problema e solução, comparação A x B, quebra de mito, jornada ("siga o dado/a carga"), análise de custo, caso de risco.
 
 ## Orçamento
-- Créditos de IA por vídeo (teto): a definir pelo Rafael.
-- Assinaturas ativas: ElevenLabs sim. Higgsfield não. Pikzels não. NexLev/vidIQ não (ver `referencias/ferramentas.md`).
+- Créditos de IA por vídeo (teto): sem teto fixo (Rafael, 2026-11-30: "pode usar quantos quiser"). Mesmo assim, a regra do CLAUDE.md vale: mostrar a estimativa do lote e esperar o ok do Rafael antes de gerar qualquer coisa paga. Padrão 720p e só ElevenLabs por enquanto.
+- Assinaturas ativas: só ElevenLabs (confirmado pelo Rafael em 2026-11-30). Higgsfield, Pikzels e NexLev/vidIQ não (ver `referencias/ferramentas.md`).
 
 ## Regras do canal
 - Nada de conselho de saúde, finanças ou investimento. Economia só como explicação de como a cadeia funciona.
